@@ -1,0 +1,213 @@
+/* ========== 全局 ========== */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+}
+
+/* ========== 头部 ========== */
+
+.app-header {
+    background: linear-gradient(135deg, #1f77b4 0%, #145d8e 100%);
+    color: white;
+    padding: 16px 32px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-icon {
+    font-size: 28px;
+}
+
+.header-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    color: #fff;
+}
+
+.header-version {
+    font-size: 12px;
+    background: rgba(255,255,255,0.2);
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+/* ========== Tab 导航 ========== */
+
+.tabs-container {
+    background: white;
+    padding: 0 24px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.custom-tab {
+    padding: 14px 24px !important;
+    font-size: 15px;
+    font-weight: 500;
+    border-bottom: 3px solid transparent !important;
+    transition: all 0.2s;
+}
+
+.custom-tab:hover {
+    color: #1f77b4;
+}
+
+.custom-tab--selected {
+    color: #1f77b4 !important;
+    border-bottom: 3px solid #1f77b4 !important;
+    font-weight: 600;
+}
+
+/* ========== 主内容区 ========== */
+
+.main-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.page-container {
+    animation: fadeIn 0.3s ease;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e8ecf1;
+}
+
+/* ========== 控制栏 ========== */
+
+.control-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 20px;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    flex-wrap: wrap;
+}
+
+.control-bar label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+    min-width: fit-content;
+}
+
+.run-btn {
+    padding: 6px 20px;
+    background: #1f77b4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.run-btn:hover {
+    background: #145d8e;
+}
+
+/* ========== 卡片 ========== */
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 4px 0;
+}
+
+.card .desc {
+    font-size: 12px;
+    color: #999;
+    margin: 0 0 16px 0;
+}
+
+/* ========== 指标卡片行 ========== */
+
+.metrics-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.metric-card {
+    background: white;
+    border-radius: 8px;
+    padding: 16px 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.metric-label {
+    font-size: 12px;
+    color: #999;
+    font-weight: 500;
+}
+
+.metric-value {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ========== 表格相关 ========== */
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner table {
+    border-collapse: collapse;
+}
+
+/* ========== 底部 ========== */
+
+.app-footer {
+    text-align: center;
+    padding: 16px;
+    color: #aaa;
+    font-size: 12px;
+    border-top: 1px solid #eee;
+    margin-top: 40px;
+}
+
+/* ========== 通用 ========== */
+
+.empty-hint {
+    color: #999;
+    text-align: center;
+    padding: 40px;
+    font-size: 15px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Select 边框定义 */
+.Select-control {
+    border-radius: 4px !important;
+}

@@ -1,0 +1,121 @@
+# Factor configuration for multi-factor stock selection model
+# Each factor has: weight, direction (1=higher_better, -1=lower_better), normalizer
+
+factors:
+  # ---- Value Factors ----
+  pe:
+    name: "市盈率"
+    category: value
+    weight: 1.0
+    direction: -1
+    normalizer: "zscore"
+
+  pb:
+    name: "市净率"
+    category: value
+    weight: 0.8
+    direction: -1
+    normalizer: "zscore"
+
+  ps:
+    name: "市销率"
+    category: value
+    weight: 0.5
+    direction: -1
+    normalizer: "zscore"
+
+  dividend_yield:
+    name: "股息率"
+    category: value
+    weight: 0.5
+    direction: 1
+    normalizer: "zscore"
+
+  # ---- Profitability Factors ----
+  roe:
+    name: "ROE"
+    category: profitability
+    weight: 1.2
+    direction: 1
+    normalizer: "zscore"
+
+  roa:
+    name: "ROA"
+    category: profitability
+    weight: 0.6
+    direction: 1
+    normalizer: "zscore"
+
+  gross_margin:
+    name: "毛利率"
+    category: profitability
+    weight: 0.5
+    direction: 1
+    normalizer: "zscore"
+
+  net_margin:
+    name: "净利率"
+    category: profitability
+    weight: 0.5
+    direction: 1
+    normalizer: "zscore"
+
+  # ---- Growth Factors ----
+  revenue_growth:
+    name: "营收增长率"
+    category: growth
+    weight: 0.8
+    direction: 1
+    normalizer: "zscore"
+
+  profit_growth:
+    name: "利润增长率"
+    category: growth
+    weight: 0.8
+    direction: 1
+    normalizer: "zscore"
+
+  # ---- Momentum Factors ----
+  momentum_1m:
+    name: "1月动量"
+    category: momentum
+    weight: 0.6
+    direction: 1
+    normalizer: "zscore"
+
+  momentum_3m:
+    name: "3月动量"
+    category: momentum
+    weight: 0.6
+    direction: 1
+    normalizer: "zscore"
+
+  momentum_6m:
+    name: "6月动量"
+    category: momentum
+    weight: 0.4
+    direction: 1
+    normalizer: "zscore"
+
+  # ---- Volatility Factors ----
+  volatility_1m:
+    name: "1月波动率"
+    category: volatility
+    weight: 0.5
+    direction: -1
+    normalizer: "zscore"
+
+  turnover_rate:
+    name: "换手率"
+    category: volatility
+    weight: 0.5
+    direction: -1
+    normalizer: "zscore"
+
+# Category weights (used to balance category contributions)
+categories:
+  value: 1.0
+  profitability: 1.0
+  growth: 1.0
+  momentum: 0.8
+  volatility: 0.5

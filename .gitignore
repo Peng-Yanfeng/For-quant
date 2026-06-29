@@ -1,0 +1,24 @@
+# 敏感配置（包含 Token）
+.env
+
+# 本地数据库（数据量大，不该提交）
+data_store/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
